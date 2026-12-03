@@ -1,0 +1,36 @@
+{
+  "Inputs" : {
+    "acceleration_z" : {
+      "MLFeatureShortDescription" : "--"
+    },
+    "rotation_z" : {
+      "MLFeatureShortDescription" : "--"
+    },
+    "acceleration_y" : {
+      "MLFeatureShortDescription" : "--"
+    },
+    "rotation_x" : {
+      "MLFeatureShortDescription" : "--"
+    },
+    "acceleration_x" : {
+      "MLFeatureShortDescription" : "--"
+    },
+    "rotation_y" : {
+      "MLFeatureShortDescription" : "--"
+    }
+  },
+  "Outputs" : {
+    "classProbability" : {
+      "MLFeatureShortDescription" : "--"
+    },
+    "predicted_activity" : {
+      "MLFeatureShortDescription" : "--"
+    }
+  },
+  "TrainingInputs" : {
+
+  },
+  "States" : {
+
+  }
+}

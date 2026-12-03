@@ -1,0 +1,24 @@
+{
+    "fileFormatVersion": "1.0.0",
+    "itemInfoEntries": {
+        "37B60166-14B2-4FF1-887C-5FF8B0E95144": {
+            "author": "com.apple.CoreML",
+            "description": "CoreML Model Specification",
+            "name": "SafeSenseActivityClassifier.mlmodel",
+            "path": "com.apple.CoreML/SafeSenseActivityClassifier.mlmodel"
+        },
+        "7AD29687-EC0E-4BB4-8131-97FC546EC374": {
+            "author": "com.apple.CoreML",
+            "description": "External Metadata Overlay",
+            "name": "Metadata.json",
+            "path": "com.apple.CoreML/Metadata.json"
+        },
+        "C80BF6F5-2D3E-466C-949C-282E6AB725CE": {
+            "author": "com.apple.CoreML",
+            "description": "External FeatureDescription Overlay",
+            "name": "FeatureDescriptions.json",
+            "path": "com.apple.CoreML/FeatureDescriptions.json"
+        }
+    },
+    "rootModelIdentifier": "37B60166-14B2-4FF1-887C-5FF8B0E95144"
+}
